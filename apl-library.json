@@ -1,0 +1,20 @@
+{
+  "name": "zfit_interface",
+  "package": "zfit-interface",
+  "version": "1.0.0",
+  "title": "مكتبة zfit_interface — مكتبة zfit_interface للغة APL للغة APL",
+  "description": "مكتبة zfit_interface للغة APL. كلمات عربية للغة APL تلف حزمة zfit_interface.",
+  "entry": "zfit_interface_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zfit-interface"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zfit_interface"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zfit_interface"
+}
